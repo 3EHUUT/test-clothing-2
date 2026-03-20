@@ -1,0 +1,2338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion — Urban Drip</title>
+    <meta name="description" content="Browse the best fashion with expert reviews and unbeatable deals at Urban Drip.">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../assets/style.css">
+    
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <span>🔥 New Drop Alert — Free Shipping on Orders Over $75</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo">
+                
+                <span class="logo-text">Urban Drip</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <a href="../index.html" class="nav-link ">Home</a>
+                
+                <a href="../category/fashion.html" class="nav-link active">Fashion</a>
+                
+                <a href="../about.html" class="nav-link ">About</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle" aria-label="Search" id="searchToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Menu" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Search overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <input type="text" class="search-input" placeholder="Search products..." id="searchInput" autocomplete="off">
+                <button class="search-close" id="searchClose">&times;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html" class="mobile-nav-link">Home</a>
+        
+        <a href="../category/fashion.html" class="mobile-nav-link">Fashion</a>
+        
+        <a href="../about.html" class="mobile-nav-link">About</a>
+    </div>
+
+    <main>
+        
+<!-- Breadcrumb -->
+<nav class="breadcrumb">
+    <div class="container">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Fashion</span>
+    </div>
+</nav>
+
+<section class="section category-page">
+    <div class="container">
+        <div class="category-header">
+            <h1 class="page-title">Fashion</h1>
+            <p class="page-subtitle">40 products found</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-group">
+                <label>Price Range:</label>
+                <select id="priceFilter" onchange="filterProducts()">
+                    <option value="all">All Prices</option>
+                    <option value="0-50">Under $50</option>
+                    <option value="50-100">$50 — $100</option>
+                    <option value="100-200">$100 — $200</option>
+                    <option value="200-500">$200 — $500</option>
+                    <option value="500-9999">$500+</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>On Sale:</label>
+                <select id="discountFilter" onchange="filterProducts()">
+                    <option value="all">All</option>
+                    <option value="yes">On Sale Only</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Sort:</label>
+                <select id="sortFilter" onchange="sortProducts()">
+                    <option value="default">Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid layout-grid" id="categoryGrid">
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="130.0" data-rating="4.7" data-views="134000">
+    <a href="../products/nike-air-max-90.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/nike-air-max-90.webp" alt="Nike Air Max 90" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Nike</span>
+        
+        <h3 class="card-title">
+            <a href="../products/nike-air-max-90.html">Nike Air Max 90</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(28900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$110.50</span>
+            <span class="price-original">$130.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">30 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Nike%20Air%20Max%2090" class="btn btn-cta" data-track="cta" data-product-id="41" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="190.0" data-rating="4.6" data-views="98000">
+    <a href="../products/adidas-ultraboost-24.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/adidas-ultraboost-24.webp" alt="Adidas Ultraboost 24" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Adidas</span>
+        
+        <h3 class="card-title">
+            <a href="../products/adidas-ultraboost-24.html">Adidas Ultraboost 24</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(19800)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$152.00</span>
+            <span class="price-original">$190.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">189 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">98000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Adidas%20Ultraboost%2024" class="btn btn-cta" data-track="cta" data-product-id="42" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="110.0" data-rating="4.5" data-views="87000">
+    <a href="../products/new-balance-550.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/new-balance-550.webp" alt="New Balance 550" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">New Balance</span>
+        
+        <h3 class="card-title">
+            <a href="../products/new-balance-550.html">New Balance 550</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(15600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$110.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">120 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">87000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=New%20Balance%20550" class="btn btn-cta" data-track="cta" data-product-id="43" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="115.0" data-rating="4.6" data-views="156000">
+    <a href="../products/nike-dunk-low.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/nike-dunk-low.webp" alt="Nike Dunk Low" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Nike</span>
+        
+        <h3 class="card-title">
+            <a href="../products/nike-dunk-low.html">Nike Dunk Low</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$115.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">127 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">156000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Nike%20Dunk%20Low" class="btn btn-cta" data-track="cta" data-product-id="44" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="160.0" data-rating="4.7" data-views="45000">
+    <a href="../products/asics-gel-kayano-31.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/asics-gel-kayano-31.webp" alt="ASICS Gel-Kayano 31" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">ASICS</span>
+        
+        <h3 class="card-title">
+            <a href="../products/asics-gel-kayano-31.html">ASICS Gel-Kayano 31</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$144.00</span>
+            <span class="price-original">$160.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">203 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=ASICS%20Gel-Kayano%2031" class="btn btn-cta" data-track="cta" data-product-id="45" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="249.0" data-rating="4.7" data-views="56000">
+    <a href="../products/carhartt-wip-og-active-jacket.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/carhartt-wip-og-active-jacket.webp" alt="Carhartt WIP OG Active Jacket" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Carhartt WIP</span>
+        
+        <h3 class="card-title">
+            <a href="../products/carhartt-wip-og-active-jacket.html">Carhartt WIP OG Active Jacket</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$224.10</span>
+            <span class="price-original">$249.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">155 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Carhartt%20WIP%20OG%20Active%20Jacket" class="btn btn-cta" data-track="cta" data-product-id="46" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="149.0" data-rating="4.7" data-views="134000">
+    <a href="../products/patagonia-better-sweater-fleece.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/patagonia-better-sweater-fleece.webp" alt="Patagonia Better Sweater Fleece" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Patagonia</span>
+        
+        <h3 class="card-title">
+            <a href="../products/patagonia-better-sweater-fleece.html">Patagonia Better Sweater Fleece</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$149.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">91 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Patagonia%20Better%20Sweater%20Fleece" class="btn btn-cta" data-track="cta" data-product-id="47" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="79.5" data-rating="4.6" data-views="345000">
+    <a href="../products/levis-501-original-fit-jeans.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/levis-501-original-fit-jeans.webp" alt="Levi's 501 Original Fit Jeans" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Levi's</span>
+        
+        <h3 class="card-title">
+            <a href="../products/levis-501-original-fit-jeans.html">Levi's 501 Original Fit Jeans</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(78000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$63.60</span>
+            <span class="price-original">$79.50</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">76 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">345000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Levi%27s%20501%20Original%20Fit%20Jeans" class="btn btn-cta" data-track="cta" data-product-id="48" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="330.0" data-rating="4.7" data-views="189000">
+    <a href="../products/the-north-face-nuptse-jacket.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/the-north-face-nuptse-jacket.webp" alt="The North Face Nuptse Jacket" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">The North Face</span>
+        
+        <h3 class="card-title">
+            <a href="../products/the-north-face-nuptse-jacket.html">The North Face Nuptse Jacket</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$330.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">60 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">189000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=The%20North%20Face%20Nuptse%20Jacket" class="btn btn-cta" data-track="cta" data-product-id="49" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="24.9" data-rating="4.5" data-views="234000">
+    <a href="../products/uniqlo-heattech-ultra-warm-t-shirt.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/uniqlo-heattech-ultra-warm-t-shirt.webp" alt="Uniqlo Heattech Ultra Warm T-Shirt" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Uniqlo</span>
+        
+        <h3 class="card-title">
+            <a href="../products/uniqlo-heattech-ultra-warm-t-shirt.html">Uniqlo Heattech Ultra Warm T-Shirt</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(45000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$24.90</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">249 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Uniqlo%20Heattech%20Ultra%20Warm%20T-Shirt" class="btn btn-cta" data-track="cta" data-product-id="50" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="170.0" data-rating="4.6" data-views="178000">
+    <a href="../products/dr-martens-1460-boot.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/dr-martens-1460-boot.webp" alt="Dr. Martens 1460 Boot" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Dr. Martens</span>
+        
+        <h3 class="card-title">
+            <a href="../products/dr-martens-1460-boot.html">Dr. Martens 1460 Boot</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(45000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$170.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">81 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">178000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Dr.%20Martens%201460%20Boot" class="btn btn-cta" data-track="cta" data-product-id="51" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="98.5" data-rating="4.7" data-views="15420">
+    <a href="../products/polo-ralph-lauren-classic-fit-mesh-polo.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/polo-ralph-lauren-classic-fit-mesh-polo.webp" alt="Polo Ralph Lauren Classic Fit Mesh Polo" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ralph Lauren</span>
+        
+        <h3 class="card-title">
+            <a href="../products/polo-ralph-lauren-classic-fit-mesh-polo.html">Polo Ralph Lauren Classic Fit Mesh Polo</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(2847)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$83.72</span>
+            <span class="price-original">$98.50</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">219 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">15420</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Polo%20Ralph%20Lauren%20Classic%20Fit%20Mesh%20Polo" class="btn btn-cta" data-track="cta" data-product-id="52" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="89.5" data-rating="4.8" data-views="22100">
+    <a href="../products/lacoste-l1212-classic-polo.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/lacoste-l1212-classic-polo.webp" alt="Lacoste L.12.12 Classic Polo" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Lacoste</span>
+        
+        <h3 class="card-title">
+            <a href="../products/lacoste-l1212-classic-polo.html">Lacoste L.12.12 Classic Polo</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(4215)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$80.55</span>
+            <span class="price-original">$89.50</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">233 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">22100</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Lacoste%20L.12.12%20Classic%20Polo" class="btn btn-cta" data-track="cta" data-product-id="53" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="450.0" data-rating="4.8" data-views="34000">
+    <a href="../products/arcteryx-beta-lt-jacket.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/arcteryx-beta-lt-jacket.webp" alt="Arc'teryx Beta LT Jacket" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Arc'teryx</span>
+        
+        <h3 class="card-title">
+            <a href="../products/arcteryx-beta-lt-jacket.html">Arc'teryx Beta LT Jacket</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(6700)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$450.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">137 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">34000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Arc%27teryx%20Beta%20LT%20Jacket" class="btn btn-cta" data-track="cta" data-product-id="54" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="110.0" data-rating="4.6" data-views="234000">
+    <a href="../products/birkenstock-arizona-sandal.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/birkenstock-arizona-sandal.webp" alt="Birkenstock Arizona Sandal" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Birkenstock</span>
+        
+        <h3 class="card-title">
+            <a href="../products/birkenstock-arizona-sandal.html">Birkenstock Arizona Sandal</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(56000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$110.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">224 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Birkenstock%20Arizona%20Sandal" class="btn btn-cta" data-track="cta" data-product-id="55" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="163.0" data-rating="4.7" data-views="456000">
+    <a href="../products/ray-ban-wayfarer-classic.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ray-ban-wayfarer-classic.webp" alt="Ray-Ban Wayfarer Classic" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ray-Ban</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ray-ban-wayfarer-classic.html">Ray-Ban Wayfarer Classic</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(89000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$146.70</span>
+            <span class="price-original">$163.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">146 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">456000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ray-Ban%20Wayfarer%20Classic" class="btn btn-cta" data-track="cta" data-product-id="56" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="55.0" data-rating="4.5" data-views="567000">
+    <a href="../products/converse-chuck-taylor-all-star.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/converse-chuck-taylor-all-star.webp" alt="Converse Chuck Taylor All Star" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Converse</span>
+        
+        <h3 class="card-title">
+            <a href="../products/converse-chuck-taylor-all-star.html">Converse Chuck Taylor All Star</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(123000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$49.50</span>
+            <span class="price-original">$55.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">137 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">567000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Converse%20Chuck%20Taylor%20All%20Star" class="btn btn-cta" data-track="cta" data-product-id="57" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="1395.0" data-rating="4.8" data-views="23000">
+    <a href="../products/canada-goose-expedition-parka.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/canada-goose-expedition-parka.webp" alt="Canada Goose Expedition Parka" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Canada Goose</span>
+        
+        <h3 class="card-title">
+            <a href="../products/canada-goose-expedition-parka.html">Canada Goose Expedition Parka</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(4500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1395.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">80 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Canada%20Goose%20Expedition%20Parka" class="btn btn-cta" data-track="cta" data-product-id="58" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="98.0" data-rating="4.4" data-views="98000">
+    <a href="../products/allbirds-tree-runners.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/allbirds-tree-runners.webp" alt="Allbirds Tree Runners" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Allbirds</span>
+        
+        <h3 class="card-title">
+            <a href="../products/allbirds-tree-runners.html">Allbirds Tree Runners</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$98.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">159 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">98000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Allbirds%20Tree%20Runners" class="btn btn-cta" data-track="cta" data-product-id="59" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="80.0" data-rating="4.5" data-views="345000">
+    <a href="../products/fjällräven-kånken-backpack.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/fjällräven-kånken-backpack.webp" alt="Fjällräven Kånken Backpack" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Fjällräven</span>
+        
+        <h3 class="card-title">
+            <a href="../products/fjällräven-kånken-backpack.html">Fjällräven Kånken Backpack</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(67000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$80.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">220 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">345000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Fj%C3%A4llr%C3%A4ven%20K%C3%A5nken%20Backpack" class="btn btn-cta" data-track="cta" data-product-id="60" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="145.0" data-rating="4.7" data-views="112000">
+    <a href="../products/hoka-clifton-9.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/hoka-clifton-9.webp" alt="Hoka Clifton 9" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Hoka</span>
+        
+        <h3 class="card-title">
+            <a href="../products/hoka-clifton-9.html">Hoka Clifton 9</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(19800)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$130.50</span>
+            <span class="price-original">$145.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">142 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">112000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Hoka%20Clifton%209" class="btn btn-cta" data-track="cta" data-product-id="61" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="89.9" data-rating="4.3" data-views="178000">
+    <a href="../products/zara-oversized-blazer.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/zara-oversized-blazer.webp" alt="Zara Oversized Blazer" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Zara</span>
+        
+        <h3 class="card-title">
+            <a href="../products/zara-oversized-blazer.html">Zara Oversized Blazer</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.3 out of 5">
+                
+                
+                ★★★★<span class="star-empty">★</span>
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$76.42</span>
+            <span class="price-original">$89.90</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">234 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">178000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Zara%20Oversized%20Blazer" class="btn btn-cta" data-track="cta" data-product-id="62" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="59.5" data-rating="4.5" data-views="18700">
+    <a href="../products/tommy-hilfiger-regular-fit-polo.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/tommy-hilfiger-regular-fit-polo.webp" alt="Tommy Hilfiger Regular Fit Polo" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Tommy Hilfiger</span>
+        
+        <h3 class="card-title">
+            <a href="../products/tommy-hilfiger-regular-fit-polo.html">Tommy Hilfiger Regular Fit Polo</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(3156)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$47.60</span>
+            <span class="price-original">$59.50</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">80 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">18700</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Tommy%20Hilfiger%20Regular%20Fit%20Polo" class="btn btn-cta" data-track="cta" data-product-id="63" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="70.0" data-rating="4.6" data-views="456000">
+    <a href="../products/vans-old-skool.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/vans-old-skool.webp" alt="Vans Old Skool" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Vans</span>
+        
+        <h3 class="card-title">
+            <a href="../products/vans-old-skool.html">Vans Old Skool</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(89000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$63.00</span>
+            <span class="price-original">$70.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">238 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">456000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Vans%20Old%20Skool" class="btn btn-cta" data-track="cta" data-product-id="64" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="2300.0" data-rating="4.8" data-views="23000">
+    <a href="../products/gucci-gg-marmont-bag.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/gucci-gg-marmont-bag.webp" alt="Gucci GG Marmont Bag" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Gucci</span>
+        
+        <h3 class="card-title">
+            <a href="../products/gucci-gg-marmont-bag.html">Gucci GG Marmont Bag</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(3400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$2300.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">84 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Gucci%20GG%20Marmont%20Bag" class="btn btn-cta" data-track="cta" data-product-id="65" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="100.0" data-rating="4.7" data-views="289000">
+    <a href="../products/adidas-samba-og.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/adidas-samba-og.webp" alt="Adidas Samba OG" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Adidas</span>
+        
+        <h3 class="card-title">
+            <a href="../products/adidas-samba-og.html">Adidas Samba OG</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(56000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">13</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$100.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">150 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">289000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Adidas%20Samba%20OG" class="btn btn-cta" data-track="cta" data-product-id="66" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="98.0" data-rating="4.8" data-views="189000">
+    <a href="../products/lululemon-align-25-leggings.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/lululemon-align-25-leggings.webp" alt="Lululemon Align 25" Leggings" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Lululemon</span>
+        
+        <h3 class="card-title">
+            <a href="../products/lululemon-align-25-leggings.html">Lululemon Align 25" Leggings</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$98.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">151 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">189000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Lululemon%20Align%2025%22%20Leggings" class="btn btn-cta" data-track="cta" data-product-id="67" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="198.0" data-rating="4.5" data-views="189000">
+    <a href="../products/timberland-premium-6-inch-boot.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/timberland-premium-6-inch-boot.webp" alt="Timberland Premium 6-Inch Boot" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Timberland</span>
+        
+        <h3 class="card-title">
+            <a href="../products/timberland-premium-6-inch-boot.html">Timberland Premium 6-Inch Boot</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$178.20</span>
+            <span class="price-original">$198.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">29 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">189000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Timberland%20Premium%206-Inch%20Boot" class="btn btn-cta" data-track="cta" data-product-id="68" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="128.0" data-rating="4.6" data-views="13400">
+    <a href="../products/hugo-boss-paddy-polo.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/hugo-boss-paddy-polo.webp" alt="Hugo Boss Paddy Polo" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Hugo Boss</span>
+        
+        <h3 class="card-title">
+            <a href="../products/hugo-boss-paddy-polo.html">Hugo Boss Paddy Polo</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(2089)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$115.20</span>
+            <span class="price-original">$128.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">149 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">13400</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Hugo%20Boss%20Paddy%20Polo" class="btn btn-cta" data-track="cta" data-product-id="69" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="149.99" data-rating="4.5" data-views="178000">
+    <a href="../products/on-cloud-5.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/on-cloud-5.webp" alt="On Cloud 5" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">On</span>
+        
+        <h3 class="card-title">
+            <a href="../products/on-cloud-5.html">On Cloud 5</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$149.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">123 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">178000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=On%20Cloud%205" class="btn btn-cta" data-track="cta" data-product-id="70" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="1650.0" data-rating="4.7" data-views="15000">
+    <a href="../products/prada-re-nylon-backpack.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/prada-re-nylon-backpack.webp" alt="Prada Re-Nylon Backpack" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Prada</span>
+        
+        <h3 class="card-title">
+            <a href="../products/prada-re-nylon-backpack.html">Prada Re-Nylon Backpack</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(2300)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1650.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">44 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">15000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Prada%20Re-Nylon%20Backpack" class="btn btn-cta" data-track="cta" data-product-id="71" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="310.0" data-rating="4.6" data-views="45000">
+    <a href="../products/stone-island-garment-dyed-crewneck.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/stone-island-garment-dyed-crewneck.webp" alt="Stone Island Garment-Dyed Crewneck" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Stone Island</span>
+        
+        <h3 class="card-title">
+            <a href="../products/stone-island-garment-dyed-crewneck.html">Stone Island Garment-Dyed Crewneck</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$310.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">39 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Stone%20Island%20Garment-Dyed%20Crewneck" class="btn btn-cta" data-track="cta" data-product-id="72" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="180.0" data-rating="4.6" data-views="112000">
+    <a href="../products/salomon-xt-6.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/salomon-xt-6.webp" alt="Salomon XT-6" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Salomon</span>
+        
+        <h3 class="card-title">
+            <a href="../products/salomon-xt-6.html">Salomon XT-6</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$180.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">68 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">112000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Salomon%20XT-6" class="btn btn-cta" data-track="cta" data-product-id="73" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="350.0" data-rating="4.5" data-views="34000">
+    <a href="../products/cos-oversized-wool-coat.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/cos-oversized-wool-coat.webp" alt="COS Oversized Wool Coat" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">COS</span>
+        
+        <h3 class="card-title">
+            <a href="../products/cos-oversized-wool-coat.html">COS Oversized Wool Coat</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(6700)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$315.00</span>
+            <span class="price-original">$350.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">191 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">34000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=COS%20Oversized%20Wool%20Coat" class="btn btn-cta" data-track="cta" data-product-id="74" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="100.0" data-rating="4.5" data-views="234000">
+    <a href="../products/asics-gel-1130.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/asics-gel-1130.webp" alt="Asics Gel-1130" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Asics</span>
+        
+        <h3 class="card-title">
+            <a href="../products/asics-gel-1130.html">Asics Gel-1130</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(45000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$100.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">160 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Asics%20Gel-1130" class="btn btn-cta" data-track="cta" data-product-id="75" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="429.0" data-rating="4.7" data-views="23000">
+    <a href="../products/barbour-bedale-wax-jacket.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/barbour-bedale-wax-jacket.webp" alt="Barbour Bedale Wax Jacket" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Barbour</span>
+        
+        <h3 class="card-title">
+            <a href="../products/barbour-bedale-wax-jacket.html">Barbour Bedale Wax Jacket</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(5600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$429.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">20 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Barbour%20Bedale%20Wax%20Jacket" class="btn btn-cta" data-track="cta" data-product-id="76" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="115.0" data-rating="4.7" data-views="890000">
+    <a href="../products/nike-air-force-1-07.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/nike-air-force-1-07.webp" alt="Nike Air Force 1 '07" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Nike</span>
+        
+        <h3 class="card-title">
+            <a href="../products/nike-air-force-1-07.html">Nike Air Force 1 '07</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(234000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$115.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">30 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">890000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Nike%20Air%20Force%201%20%2707" class="btn btn-cta" data-track="cta" data-product-id="77" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="1595.0" data-rating="4.7" data-views="18000">
+    <a href="../products/moncler-maya-short-down-jacket.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/moncler-maya-short-down-jacket.webp" alt="Moncler Maya Short Down Jacket" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Moncler</span>
+        
+        <h3 class="card-title">
+            <a href="../products/moncler-maya-short-down-jacket.html">Moncler Maya Short Down Jacket</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(3400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1595.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">228 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">18000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Moncler%20Maya%20Short%20Down%20Jacket" class="btn btn-cta" data-track="cta" data-product-id="78" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="140.0" data-rating="4.4" data-views="134000">
+    <a href="../products/acne-studios-face-beanie.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/acne-studios-face-beanie.webp" alt="Acne Studios Face Beanie" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Acne Studios</span>
+        
+        <h3 class="card-title">
+            <a href="../products/acne-studios-face-beanie.html">Acne Studios Face Beanie</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$140.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">96 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Acne%20Studios%20Face%20Beanie" class="btn btn-cta" data-track="cta" data-product-id="79" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="fashion" data-price="495.0" data-rating="4.5" data-views="23000">
+    <a href="../products/maison-margiela-replica-sneakers.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/maison-margiela-replica-sneakers.webp" alt="Maison Margiela Replica Sneakers" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Maison Margiela</span>
+        
+        <h3 class="card-title">
+            <a href="../products/maison-margiela-replica-sneakers.html">Maison Margiela Replica Sneakers</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(5600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$495.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">159 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Maison%20Margiela%20Replica%20Sneakers" class="btn btn-cta" data-track="cta" data-product-id="80" target="_blank" rel="noopener noreferrer">
+            Shop Now →
+        </a>
+    </div>
+</article>
+            
+        </div>
+
+        <!-- Pagination (B3 spec) -->
+        
+
+        <!-- Banner -->
+        
+    </div>
+</section>
+
+    </main>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    <div>
+                        <strong>Free Shipping</strong>
+                        <span>On orders over $50</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <div>
+                        <strong>Secure Payment</strong>
+                        <span>100% protected</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div>
+                        <strong>24/7 Support</strong>
+                        <span>Dedicated assistance</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                    <div>
+                        <strong>Best Prices</strong>
+                        <span>Guaranteed deals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html" class="footer-logo">Urban Drip</a>
+                    <p class="footer-desc">Streetwear essentials delivered worldwide</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    
+                    <a href="../category/fashion.html">Fashion</a>
+                    
+                </div>
+                <div class="footer-col">
+                    <h4>Info</h4>
+                    <a href="../about.html">About Us</a>
+                    <a href="../terms.html">Terms of Service</a>
+                    <a href="../privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Discover</h4>
+                    <a href="../index.html">Featured Products</a>
+                    
+                    <a href="../category/fashion.html">Best Fashion</a>
+                    
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Urban Drip. All rights reserved.</p>
+                <p class="disclaimer">Prices shown are approximate. Actual prices on the seller's website may differ. We earn affiliate commissions from qualifying purchases.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <p>We use cookies to improve your experience. By continuing, you agree to our <a href="../privacy.html">Privacy Policy</a>.</p>
+        <button onclick="acceptCookies()">Accept</button>
+    </div>
+
+    
+    <script src="../assets/main.js"></script>
+    
+</body>
+</html>
